@@ -299,7 +299,16 @@ address {
   display: flex;
   align-items: baseline;
   gap: 0.45rem;
-  margin: 0 0 1.2rem;
+  margin: 0;
+}
+
+.precio-nota {
+  margin: 0.28rem 0 1.2rem;
+  max-width: 38ch;
+  color: var(--tinta-suave);
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.35;
 }
 
 .precio strong {
@@ -390,8 +399,17 @@ address {
 
 .portada.con-foto .kicker,
 .portada.con-foto .entradilla,
-.portada.con-foto .precio span {
+.portada.con-foto .precio span,
+.portada.con-foto .precio-nota {
   color: rgba(255, 248, 236, 0.86);
+}
+
+/* The fixed WhatsApp button sits over the lower right of the hero on small screens. */
+@media (max-width: 820px) {
+  .portada.con-foto .precio-nota {
+    margin-bottom: 4.6rem;
+    color: rgba(255, 248, 236, 0.94);
+  }
 }
 
 .portada.con-foto .boton-secundario {
@@ -436,6 +454,14 @@ address {
   display: block;
   margin-top: 0.2rem;
   font-weight: 600;
+}
+
+.fichas .precio-nota {
+  display: block;
+  max-width: none;
+  margin: 0.35rem 0 0;
+  font-size: 0.84rem;
+  line-height: 1.4;
 }
 
 .planta ul {
@@ -608,6 +634,12 @@ address {
 
 .pie p {
   margin: 0.2rem 0;
+}
+
+.pie .precio-nota {
+  max-width: none;
+  margin: 0 0 0.2rem;
+  font-size: 0.84rem;
 }
 
 .whatsapp-fijo {
